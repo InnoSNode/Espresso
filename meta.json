@@ -7,14 +7,14 @@
   "client_version": "v1.0.0",
   "icon": {
     "14x14": {
-    "@1x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/14x14.png",
-    "@2x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/28x28.png",
-    "@3x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/42x42.png"
+    "@1x": "https://raw.githubusercontent.com/InnoSSolution/Espresso/refs/heads/main/14x14.png",
+    "@2x": "https://raw.githubusercontent.com/InnoSSolution/Espresso/refs/heads/main/28x28.png",
+    "@3x": "https://raw.githubusercontent.com/InnoSSolution/Espresso/refs/heads/main/42x42.png"
     },
   "24x24": {
-    "@1x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/24x24.png",
-    "@2x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/48x48.png",
-    "@3x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/72x72.png"
+    "@1x": "https://raw.githubusercontent.com/InnoSSolution/Espresso/refs/heads/main/24x24.png",
+    "@2x": "https://raw.githubusercontent.com/InnoSSolution/Espresso/refs/heads/main/48x48.png",
+    "@3x": "https://raw.githubusercontent.com/InnoSSolution/Espresso/refs/heads/main/72x72.png"
     }
   }
 }
