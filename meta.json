@@ -1,0 +1,20 @@
+{
+  "pub_key": "BLS_VER_KEY~ykrklxdNiiEaAJK3ytnkw9vs-qnBeXspgkOtnUdlZCRh_jCq1OYLjM2iGiKUwEZCaInJ0QBkMgmtDtN0x567Gu3Y88GmxaaEvGu7d8HgRQ3X_NWbGkamoR2SqCJHrBUdal2ZoomRygNiGPqSK5iUGVsDFAt_FgTs4CiwZE2iVha9",
+  "name": "InnoS",
+  "description": "We provide reliable infrastructure and validation services across multiple blockchain networks",
+  "company_name": "Inno Solutions",
+  "company_website": "https://stack.innos.vn",
+  "client_version": "v1.0.0",
+  "icon": {
+    "14x14": {
+    "@1x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/14x14.png",
+    "@2x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/28x28.png",
+    "@3x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/42x42.png"
+    },
+  "24x24": {
+    "@1x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/24x24.png",
+    "@2x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/48x48.png",
+    "@3x": "https://raw.githubusercontent.com/lovestory1708/Espresso/refs/heads/main/72x72.png"
+    }
+  }
+}
